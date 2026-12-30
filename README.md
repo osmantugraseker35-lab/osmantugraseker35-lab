@@ -1,0 +1,18 @@
+### Yazılım
+
+**[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
+Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
+
+**[defter](https://github.com/osmantugraseker35-lab/defter)** · Python
+Sıfırdan yazılmış tek dosyalık SQL veritabanı: B+ ağacı, işlem günlüğü, sorgu planlayıcı. Rastgele sorgularla SQLite'a karşı, her yazma noktasında kesilen sahte bir diskle de elektrik kesintisine karşı test ediliyor.
+
+**[baski-kontrol](https://github.com/osmantugraseker35-lab/baski-kontrol)** · TypeScript
+STL ve 3MF modellerini 3D baskıdan önce denetler: ince duvar, desteksiz bölge, açık kenar, tablaya sığma. Tarayıcıda çalışır, dosya bilgisayardan çıkmaz.
+
+### 3D baskı maketleri
+
+Python ve Blender ile hazırlanan, ölçekli, basılmaya hazır modeller. Resmî değildir, hobi projesidir.
+
+- **Hava:** [KAAN](https://github.com/osmantugraseker35-lab/KAAN_3D_Maket) · [Hürkuş](https://github.com/osmantugraseker35-lab/Hurkus_3D_Maket) · [ATAK](https://github.com/osmantugraseker35-lab/ATAK_3D_Maket) · [Gökbey](https://github.com/osmantugraseker35-lab/gokbey3dbaski) · [TB2](https://github.com/osmantugraseker35-lab/TB2_3D_Maket) · [TB3](https://github.com/osmantugraseker35-lab/TB3_3D_Maket) · [Akıncı](https://github.com/osmantugraseker35-lab/Akinci_3D_Maket) · [ANKA](https://github.com/osmantugraseker35-lab/ANKA_3D_Maket) · [Aksungur](https://github.com/osmantugraseker35-lab/Aksungur_3D_Maket)
+- **Kara:** [Altay](https://github.com/osmantugraseker35-lab/Altay_3D_Maket) · [Fırtına](https://github.com/osmantugraseker35-lab/Firtina_3D_Maket) · [KORKUT](https://github.com/osmantugraseker35-lab/KORKUT_3D_Maket) · [KAPLAN STA](https://github.com/osmantugraseker35-lab/KAPLAN_STA_3D_Maket) · [PARS İzci](https://github.com/osmantugraseker35-lab/Pars_Izci_3D_Maket) · [ZAHA](https://github.com/osmantugraseker35-lab/ZAHA_3D_Maket) · [Kirpi II](https://github.com/osmantugraseker35-lab/Kirpi_II_3D_Maket) · [Ejder Yalçın](https://github.com/osmantugraseker35-lab/Ejder_Yalcin_3D_Maket) · [HİSAR A+](https://github.com/osmantugraseker35-lab/HISAR_A_3D_Maket) · [SİPER](https://github.com/osmantugraseker35-lab/SIPER_3D_Maket) · [Yıldırımhan](https://github.com/osmantugraseker35-lab/yildirimhan3dbaski)
+- **Deniz:** [TCG Anadolu](https://github.com/osmantugraseker35-lab/TCG_Anadolu_3D_Maket) · [TCG İstanbul](https://github.com/osmantugraseker35-lab/TCG_Istanbul_3D_Maket) · [TCG Pirireis](https://github.com/osmantugraseker35-lab/TCG_Pirireis_3D_Maket) · [TCG Ufuk](https://github.com/osmantugraseker35-lab/TCG_Ufuk_3D_Maket) · [SANCAR SİDA](https://github.com/osmantugraseker35-lab/Sancar_SIDA_3D_Maket)
