@@ -3,6 +3,9 @@
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
+**[kaynak](https://github.com/osmantugraseker35-lab/kaynak)** · Rust
+Git çakışmalarını satırlara değil kodun yapısına bakarak çözen birleştirme aracı, dokuz dil tanır. Geliştirirken bakılmamış 10 açık kaynak depoda git'in çakışmayla bıraktığı 1.503 dosyanın 737'sini çözdü, 630'u o gün insanın kaydettiğiyle aynı. [Dene](https://osmantugraseker35-lab.github.io/kaynak/)
+
 **[kordugum](https://github.com/osmantugraseker35-lab/kordugum)** · TypeScript
 Tek bir metinle kilitlenen JavaScript regexlerini bulur, her metinde aynı eşleştiğini kanıtladığı hızlı karşılığını yazar. Popüler npm paketlerinin 23.704 regexinde bulduğu 76 üstel regexin hepsi Node'u gerçekten kilitledi. Komut satırı ve ESLint kuralı var. [Dene](https://osmantugraseker35-lab.github.io/kordugum/)
 
