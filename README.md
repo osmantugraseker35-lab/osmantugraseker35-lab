@@ -3,6 +3,9 @@
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
+**[cizelge](https://github.com/osmantugraseker35-lab/cizelge)** · Rust, TypeScript
+Okulun haftalık ders programını tarayıcıda çıkarır. Bir dersi elle taşıyınca gerisini az oynatarak düzeltir, program çıkmıyorsa hangi kuralların takıldığını söyler. SAT çözücüsü sıfırdan yazıldı, yanıtları OR-Tools ile karşılaştırılıyor. [Dene](https://osmantugraseker35-lab.github.io/cizelge/)
+
 **[gerisar](https://github.com/osmantugraseker35-lab/gerisar)** · Python
 Programı satır satır kaydedip tarayıcıda ileri geri sardıran hata ayıklayıcı. Bir değişkene tıklayınca onu değiştiren bütün satırlar sıralanır, kalan pytest testlerinin kaydını da çıkarır. Kaydı, rastgele programlarda bağımsız bir izleyiciyle karşılaştırılıyor. [Dene](https://osmantugraseker35-lab.github.io/gerisar/)
 
