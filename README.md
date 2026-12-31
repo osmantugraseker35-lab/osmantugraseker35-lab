@@ -6,6 +6,9 @@ Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, de�
 **[defter](https://github.com/osmantugraseker35-lab/defter)** · Python
 Sıfırdan yazılmış tek dosyalık SQL veritabanı: B+ ağacı, işlem günlüğü, sorgu planlayıcı. Rastgele sorgularla SQLite'a karşı, her yazma noktasında kesilen sahte bir diskle de elektrik kesintisine karşı test ediliyor.
 
+**[kanca](https://github.com/osmantugraseker35-lab/kanca)** · Rust
+Webhook teslim sunucusu: olayı diske yazar, imzalar, alıcı kapalıysa yeniden dener, geçmişini panelde gösterir. Masaüstü bilgisayarda saniyede 12 bin olay kabul ediyor. Testleri süreci yük altında öldürüp kayıp arıyor.
+
 **[baski-kontrol](https://github.com/osmantugraseker35-lab/baski-kontrol)** · TypeScript
 STL ve 3MF modellerini 3D baskıdan önce denetler: ince duvar, desteksiz bölge, açık kenar, tablaya sığma. Tarayıcıda çalışır, dosya bilgisayardan çıkmaz. [Dene](https://osmantugraseker35-lab.github.io/baski-kontrol/)
 
