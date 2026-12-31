@@ -1,9 +1,9 @@
 **[All programs and models on one page](https://osmantugraseker35-lab.github.io/?lang=en)** · [Türkçe](#türkçe)
 
-<a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en"><img src="https://raw.githubusercontent.com/osmantugraseker35-lab/school-timetable/main/docs/paylasim.jpg" width="49%" alt="School Timetable: free school timetable maker"></a>
-<a href="https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en"><img src="https://raw.githubusercontent.com/osmantugraseker35-lab/e-invoice-checker/main/docs/paylasim.jpg" width="49%" alt="E-Invoice Checker: Turkish e-invoice XML viewer"></a>
-<a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en"><img src="https://raw.githubusercontent.com/osmantugraseker35-lab/regex-doctor/main/docs/paylasim.jpg" width="49%" alt="Regex Doctor: finds regexes that hang"></a>
-<a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en"><img src="https://raw.githubusercontent.com/osmantugraseker35-lab/pg-lock-check/main/docs/paylasim.jpg" width="49%" alt="PG Lock Check: which tables does a Postgres migration lock"></a>
+<a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en"><img src="kart/school-timetable.jpg" width="49%" alt="School Timetable: free school timetable maker"></a>
+<a href="https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en"><img src="kart/e-invoice-checker.jpg" width="49%" alt="E-Invoice Checker: Turkish e-invoice XML viewer"></a>
+<a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en"><img src="kart/regex-doctor.jpg" width="49%" alt="Regex Doctor: finds regexes that hang"></a>
+<a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en"><img src="kart/pg-lock-check.jpg" width="49%" alt="PG Lock Check: which tables does a Postgres migration lock"></a>
 
 ### Software
 
