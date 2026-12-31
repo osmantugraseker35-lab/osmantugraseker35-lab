@@ -7,6 +7,9 @@
 
 ### Yazılım
 
+**[atolye](https://github.com/osmantugraseker35-lab/atolye)** · Rust
+Programlarımı tek yerden indirip açan küçük Windows uygulaması. Günceller ve kaldırır, inen dosyanın boyutunu ve SHA-256 özetini denetler.
+
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
@@ -38,16 +41,16 @@ Raft ile uzlaşan dağıtık anahtar-değer deposu. Lider çökse de yanıtlanm�
 Türkçe sözdizimli, statik türlü programlama dili. Derleyicisi WebAssembly üretir ve kendisi de tarayıcıda çalışır. Üretilen kod, rastgele programlarla bağımsız bir yorumlayıcıya karşı test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/hece/)
 
 **[beraber](https://github.com/osmantugraseker35-lab/beraber)** · TypeScript
-Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopunca yazmaya devam edilir, geri gelince herkesin yazdığı birleşir. Birleştirmeyi yapan CRDT sıfırdan yazıldı, rastgele senaryolarla test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/beraber/)
+Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopunca yazmaya devam edilir, geri gelince herkesin yazdığı birleşir. Kendi sunucunda hesap ve belge başına okuma, yazma yetkisi var, varsayılan boyut sınırı yok. Birleştirmeyi yapan CRDT sıfırdan yazıldı, rastgele senaryolarla test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/beraber/)
 
 **[defter](https://github.com/osmantugraseker35-lab/defter)** · Python
 Sıfırdan yazılmış tek dosyalık SQL veritabanı: B+ ağacı, işlem günlüğü, sorgu planlayıcı. Rastgele sorgularla SQLite'a karşı, her yazma noktasında kesilen sahte bir diskle de elektrik kesintisine karşı test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/defter/)
 
 **[kanca](https://github.com/osmantugraseker35-lab/kanca)** · Rust
-Webhook teslim sunucusu: olayı diske yazar, imzalar, alıcı kapalıysa yeniden dener, geçmişini panelde gösterir. Masaüstü bilgisayarda saniyede 12 bin olay kabul ediyor. Testleri süreci yük altında öldürüp kayıp arıyor. `kanca --dene` hazır örneklerle açılır.
+Webhook teslim sunucusu: olayı diske yazar, imzalar, alıcı kapalıysa yeniden dener, geçmişini panelde gösterir. Panelde kullanıcı hesapları ve dört yetki var, aynı makinede birden çok sunucu aynı veritabanını paylaşabilir. Masaüstü bilgisayarda saniyede 12 bin olay kabul ediyor. Testleri süreci yük altında öldürüp kayıp arıyor. `kanca --dene` hazır örneklerle açılır.
 
 **[baski-kontrol](https://github.com/osmantugraseker35-lab/baski-kontrol)** · TypeScript
-STL ve 3MF modellerini 3D baskıdan önce denetler: ince duvar, desteksiz bölge, açık kenar, tablaya sığma. Tarayıcıda çalışır, dosya bilgisayardan çıkmaz. [Dene](https://osmantugraseker35-lab.github.io/baski-kontrol/)
+STL ve 3MF modellerini 3D baskıdan önce denetler: ince duvar, desteksiz bölge, açık kenar, tablaya sığma. Birden çok dosyayı bir listede denetler. Tarayıcıda çalışır, dosya bilgisayardan çıkmaz. [Dene](https://osmantugraseker35-lab.github.io/baski-kontrol/)
 
 ### 3D baskı maketleri
 
