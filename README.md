@@ -3,6 +3,9 @@
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
+**[hece](https://github.com/osmantugraseker35-lab/hece)** · Rust
+Türkçe sözdizimli, statik türlü programlama dili. Derleyicisi WebAssembly üretir ve kendisi de tarayıcıda çalışır. Üretilen kod, rastgele programlarla bağımsız bir yorumlayıcıya karşı test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/hece/)
+
 **[beraber](https://github.com/osmantugraseker35-lab/beraber)** · TypeScript
 Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopunca yazmaya devam edilir, geri gelince herkesin yazdığı birleşir. Birleştirmeyi yapan CRDT sıfırdan yazıldı, rastgele senaryolarla test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/beraber/)
 
