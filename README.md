@@ -3,6 +3,9 @@
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
+**[suret](https://github.com/osmantugraseker35-lab/suret)** · TypeScript
+e-Fatura XML'ini tarayıcıda açar, hesabını ve elektronik imzasını denetler. Chrome'un kaldırdığı XSLT için kendi motoru var, GİB'in örnek faturalarında libxslt ile aynı sonucu veriyor. [Dene](https://osmantugraseker35-lab.github.io/suret/)
+
 **[kaynak](https://github.com/osmantugraseker35-lab/kaynak)** · Rust
 Git çakışmalarını satırlara değil kodun yapısına bakarak çözen birleştirme aracı, dokuz dil tanır. 10 açık kaynak depoda git'in çakışmayla bıraktığı 1.503 dosyanın 737'sini çözdü, 630'u o gün insanın kaydettiğiyle aynı. [Dene](https://osmantugraseker35-lab.github.io/kaynak/)
 
