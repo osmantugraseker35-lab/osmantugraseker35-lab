@@ -7,9 +7,6 @@
 
 ### Software
 
-**[Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)** · Rust
-A small Windows app that downloads and opens my programs from one place. It updates and removes them, and checks the size and SHA-256 of every file it downloads. [Download](https://github.com/osmantugraseker35-lab/project-launcher/releases/latest/download/project-launcher.exe)
-
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Flowchart editor. Draw a chart, run it step by step and watch the variables. There are Windows, Linux and Android builds, and it opens Flowgorithm and draw.io files.
 
@@ -65,9 +62,6 @@ Print-ready scale models made with Python and Blender. Unofficial fan projects.
 **[Bütün programlar ve maketler tek sayfada](https://osmantugraseker35-lab.github.io/?lang=tr)**
 
 ### Yazılım
-
-**[atölye](https://github.com/osmantugraseker35-lab/project-launcher)** · Rust
-Programlarımı tek yerden indirip açan küçük Windows uygulaması. Günceller ve kaldırır, inen dosyanın boyutunu ve SHA-256 özetini denetler. [İndir](https://github.com/osmantugraseker35-lab/project-launcher/releases/latest/download/project-launcher.exe)
 
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
