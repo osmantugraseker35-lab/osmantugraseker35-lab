@@ -3,6 +3,9 @@
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
+**[arabul](https://github.com/osmantugraseker35-lab/arabul)** · TypeScript
+Statik siteler için sunucusuz arama. Türkçe ekleri söker, "kitaplarımızdan" yazınca "kitabı" geçen sayfayı da bulur. Aynı sorgularda Pagefind sayfaların %85'ini, arabul %97'sini buldu. [Dene](https://osmantugraseker35-lab.github.io/arabul/)
+
 **[cogunluk](https://github.com/osmantugraseker35-lab/cogunluk)** · TypeScript
 Raft ile uzlaşan dağıtık anahtar-değer deposu. Lider çökse de yanıtlanmış yazma kaybolmaz. Çöken sunucu, kopan ağ ve yarım kalan disk yazmasıyla binlerce rastgele senaryoda doğrusallanabilirliği denetleniyor. Tarayıcıda beş sunuculu bir küme bozulup izlenebiliyor. [Dene](https://osmantugraseker35-lab.github.io/cogunluk/)
 
