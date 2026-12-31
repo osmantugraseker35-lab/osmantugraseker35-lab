@@ -3,6 +3,9 @@
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
+**[beraber](https://github.com/osmantugraseker35-lab/beraber)** · TypeScript
+Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopunca yazmaya devam edilir, geri gelince herkesin yazdığı birleşir. Birleştirmeyi yapan CRDT sıfırdan yazıldı, rastgele senaryolarla test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/beraber/)
+
 **[defter](https://github.com/osmantugraseker35-lab/defter)** · Python
 Sıfırdan yazılmış tek dosyalık SQL veritabanı: B+ ağacı, işlem günlüğü, sorgu planlayıcı. Rastgele sorgularla SQLite'a karşı, her yazma noktasında kesilen sahte bir diskle de elektrik kesintisine karşı test ediliyor.
 
