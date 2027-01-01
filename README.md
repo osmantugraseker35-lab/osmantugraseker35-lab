@@ -21,6 +21,9 @@ A distributed key-value store that agrees through Raft. Acknowledged writes surv
 
 ### More software
 
+**[Cutstock](https://github.com/osmantugraseker35-lab/cut-stock)** · JavaScript, Web Workers
+Plans cuts from equal-length bars in the browser. The sample order fits 17 pieces into five bars instead of the six used by first fit decreasing. Print the layout or export the cuts as CSV. [Try it](https://osmantugraseker35-lab.github.io/cut-stock/?v=4)
+
 **[Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)** · Rust
 A small Windows app that downloads and opens my programs from one place. It updates and removes them, and checks the size and SHA-256 of every file it downloads. [Download](https://github.com/osmantugraseker35-lab/project-launcher/releases/latest/download/project-launcher.exe)
 
@@ -81,6 +84,9 @@ Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopu
 Raft ile uzlaşan dağıtık anahtar-değer deposu. Lider çökse de yanıtlanmış yazma kaybolmaz. Çöken sunucu, kopan ağ ve yarım kalan disk yazmasıyla binlerce rastgele senaryoda doğrusallanabilirliği denetleniyor. Tarayıcıda beş sunuculu bir küme bozulup zamanı geri sarılabiliyor. [Dene](https://osmantugraseker35-lab.github.io/raft-playground/?lang=tr)
 
 ### Diğer programlar
+
+**[Cutstock](https://github.com/osmantugraseker35-lab/cut-stock)** · JavaScript, Web Workers
+Aynı boydaki profillerden hangi parçaları keseceğini tarayıcıda gösterir. Örnek siparişte ilk yerleştirme 6 profil kullanırken Cutstock 17 parçayı 5 profile sığdırır. Planı yazdırabilir veya kesim listesini CSV olarak indirebilirsin. [Dene](https://osmantugraseker35-lab.github.io/cut-stock/?v=4)
 
 **[atölye](https://github.com/osmantugraseker35-lab/project-launcher)** · Rust
 Programlarımı tek yerden indirip açan küçük Windows uygulaması. Günceller ve kaldırır, inen dosyanın boyutunu ve SHA-256 özetini denetler. [İndir](https://github.com/osmantugraseker35-lab/project-launcher/releases/latest/download/project-launcher.exe)
