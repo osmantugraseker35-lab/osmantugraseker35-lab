@@ -2,10 +2,24 @@
 
 <a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en"><img src="kart/school-timetable.jpg" width="49%" alt="School Timetable: free school timetable maker"></a>
 <a href="https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en"><img src="kart/e-invoice-checker.jpg" width="49%" alt="E-Invoice Checker: Turkish e-invoice XML viewer"></a>
-<a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en"><img src="kart/regex-doctor.jpg" width="49%" alt="Regex Doctor: finds regexes that hang"></a>
-<a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en"><img src="kart/pg-lock-check.jpg" width="49%" alt="PG Lock Check: which tables does a Postgres migration lock"></a>
+<a href="https://osmantugraseker35-lab.github.io/collab-editor/?lang=en"><img src="kart/collab-editor.jpg" width="49%" alt="Collab Editor: write one text together, even offline"></a>
+<a href="https://osmantugraseker35-lab.github.io/raft-playground/?lang=en"><img src="kart/raft-playground.jpg" width="49%" alt="Raft Playground: break a Raft cluster, then rewind it"></a>
 
-### Software
+### Start here
+
+**[School Timetable](https://github.com/osmantugraseker35-lab/school-timetable)** · Rust, TypeScript
+Builds a school's weekly timetable in the browser, from primary to high school. You move lessons by hand, it warns about clashes and can fix them. Each class and teacher timetable downloads as PNG. The SAT solver is written from scratch and compared against OR-Tools. [Try it](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)
+
+**[E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · TypeScript
+Opens Turkish e-invoice XML in the browser and checks its totals and electronic signature. It has its own engine for the XSLT that Chrome removed and gives the same result as libxslt on the revenue administration's sample invoices. Exports many invoices to Excel. [Try it](https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en)
+
+**[Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor)** · TypeScript
+An editor where several people write the same text at once. Keep typing offline; everything merges when you reconnect. On your own server there are accounts, per-document read and write permissions and no default size limit. The CRDT is written from scratch and tested with random scenarios. [Try it](https://osmantugraseker35-lab.github.io/collab-editor/?lang=en)
+
+**[Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground)** · TypeScript
+A distributed key-value store that agrees through Raft. Acknowledged writes survive a leader crash. Linearizability is checked over thousands of random runs with crashes, broken networks and torn disk writes. In the browser you can break a five-server cluster and rewind it. [Try it](https://osmantugraseker35-lab.github.io/raft-playground/?lang=en)
+
+### More software
 
 **[Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)** · Rust
 A small Windows app that downloads and opens my programs from one place. It updates and removes them, and checks the size and SHA-256 of every file it downloads. [Download](https://github.com/osmantugraseker35-lab/project-launcher/releases/latest/download/project-launcher.exe)
@@ -13,17 +27,11 @@ A small Windows app that downloads and opens my programs from one place. It upda
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Flowchart editor. Draw a chart, run it step by step and watch the variables. There are Windows, Linux and Android builds, and it opens Flowgorithm and draw.io files.
 
-**[E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · TypeScript
-Opens Turkish e-invoice XML in the browser and checks its totals and electronic signature. It has its own engine for the XSLT that Chrome removed and gives the same result as libxslt on the revenue administration's sample invoices. Exports many invoices to Excel. [Try it](https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en)
-
 **[Structural Merge](https://github.com/osmantugraseker35-lab/structural-merge)** · Rust
 A merge tool that resolves git conflicts by the structure of the code instead of its lines, in nine languages. Across 10 open source repositories it resolved 737 of 1,503 files git left in conflict, 630 of them identical to what the human committed that day. [Try it](https://osmantugraseker35-lab.github.io/structural-merge/?lang=en)
 
 **[Regex Doctor](https://github.com/osmantugraseker35-lab/regex-doctor)** · TypeScript
 Finds JavaScript regexes that a single string can hang, and writes a fast one proven to match the same way on every input. All 76 exponential regexes it found among 23,704 from popular npm packages really did hang Node. Command line and ESLint rule included. [Try it](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en)
-
-**[School Timetable](https://github.com/osmantugraseker35-lab/school-timetable)** · Rust, TypeScript
-Builds a school's weekly timetable in the browser, from primary to high school. You move lessons by hand, it warns about clashes and can fix them. Each class and teacher timetable downloads as PNG. The SAT solver is written from scratch and compared against OR-Tools. [Try it](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)
 
 **[Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind)** · Python
 A debugger that records a program line by line and scrubs back and forth in the browser. Click a variable to list every line that changed it; failing pytest tests get a recording too. Recordings are compared against an independent tracer on random programs. [Try it](https://osmantugraseker35-lab.github.io/python-rewind/?lang=en)
@@ -34,14 +42,8 @@ Runs a Postgres migration in an embedded Postgres, shows which table it closes a
 **[Static Search](https://github.com/osmantugraseker35-lab/static-search)** · TypeScript
 Serverless search for static sites that strips Turkish suffixes, so typing "kitaplarımızdan" also finds a page that says "kitabı". On the same queries Pagefind found 85% of the pages and this found 97%. It also searches your own Word, epub and subtitle files. [Try it](https://osmantugraseker35-lab.github.io/static-search/?lang=en)
 
-**[Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground)** · TypeScript
-A distributed key-value store that agrees through Raft. Acknowledged writes survive a leader crash. Linearizability is checked over thousands of random runs with crashes, broken networks and torn disk writes. In the browser you can break a five-server cluster and rewind it. [Try it](https://osmantugraseker35-lab.github.io/raft-playground/?lang=en)
-
 **[Turkish Lang](https://github.com/osmantugraseker35-lab/turkish-lang)** · Rust
 A statically typed programming language with Turkish syntax. The compiler emits WebAssembly and itself runs in the browser. Generated code is tested against an independent interpreter on random programs. [Try it](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)
-
-**[Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor)** · TypeScript
-An editor where several people write the same text at once. Keep typing offline; everything merges when you reconnect. On your own server there are accounts, per-document read and write permissions and no default size limit. The CRDT is written from scratch and tested with random scenarios. [Try it](https://osmantugraseker35-lab.github.io/collab-editor/?lang=en)
 
 **[Pure Python SQL](https://github.com/osmantugraseker35-lab/pure-python-sql)** · Python
 A single-file SQL database written from scratch: B+ tree, write-ahead log, query planner. Tested against SQLite with random queries, and against power cuts with a fake disk that stops at every write. [Try it](https://osmantugraseker35-lab.github.io/pure-python-sql/?lang=en)
@@ -64,7 +66,21 @@ Print-ready scale models made with Python and Blender. Unofficial fan projects.
 
 **[Bütün programlar ve maketler tek sayfada](https://osmantugraseker35-lab.github.io/?lang=tr)**
 
-### Yazılım
+### Önce bunlar
+
+**[çizelge](https://github.com/osmantugraseker35-lab/school-timetable)** · Rust, TypeScript
+Okulun haftalık ders programını tarayıcıda hazırlar: ilkokul, ortaokul, lise. Dersleri elle taşırsın, çakışma olursa uyarır, istersen düzeltir. Her sınıfın ve öğretmenin programı PNG olarak iner. SAT çözücüsü sıfırdan yazıldı, yanıtları OR-Tools ile karşılaştırılıyor. [Dene](https://osmantugraseker35-lab.github.io/school-timetable/?lang=tr)
+
+**[suret](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · TypeScript
+e-Fatura XML'ini tarayıcıda açar, hesabını ve elektronik imzasını denetler. Chrome'un kaldırdığı XSLT için kendi motoru var, GİB'in örnek faturalarında libxslt ile aynı sonucu veriyor. Birden çok faturayı Excel'e aktarır. [Dene](https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=tr)
+
+**[beraber](https://github.com/osmantugraseker35-lab/collab-editor)** · TypeScript
+Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopunca yazmaya devam edilir, geri gelince herkesin yazdığı birleşir. Kendi sunucunda hesap ve belge başına okuma, yazma yetkisi var, varsayılan boyut sınırı yok. Birleştirmeyi yapan CRDT sıfırdan yazıldı, rastgele senaryolarla test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/collab-editor/?lang=tr)
+
+**[çoğunluk](https://github.com/osmantugraseker35-lab/raft-playground)** · TypeScript
+Raft ile uzlaşan dağıtık anahtar-değer deposu. Lider çökse de yanıtlanmış yazma kaybolmaz. Çöken sunucu, kopan ağ ve yarım kalan disk yazmasıyla binlerce rastgele senaryoda doğrusallanabilirliği denetleniyor. Tarayıcıda beş sunuculu bir küme bozulup zamanı geri sarılabiliyor. [Dene](https://osmantugraseker35-lab.github.io/raft-playground/?lang=tr)
+
+### Diğer programlar
 
 **[atölye](https://github.com/osmantugraseker35-lab/project-launcher)** · Rust
 Programlarımı tek yerden indirip açan küçük Windows uygulaması. Günceller ve kaldırır, inen dosyanın boyutunu ve SHA-256 özetini denetler. [İndir](https://github.com/osmantugraseker35-lab/project-launcher/releases/latest/download/project-launcher.exe)
@@ -72,17 +88,11 @@ Programlarımı tek yerden indirip açan küçük Windows uygulaması. Güncelle
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · C#
 Akış şeması düzenleyicisi. Şemayı çizip adım adım çalıştırır, değişkenleri gösterir. Windows, Linux ve Android sürümü var, Flowgorithm ve draw.io dosyalarını açar.
 
-**[suret](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · TypeScript
-e-Fatura XML'ini tarayıcıda açar, hesabını ve elektronik imzasını denetler. Chrome'un kaldırdığı XSLT için kendi motoru var, GİB'in örnek faturalarında libxslt ile aynı sonucu veriyor. Birden çok faturayı Excel'e aktarır. [Dene](https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=tr)
-
 **[kaynak](https://github.com/osmantugraseker35-lab/structural-merge)** · Rust
 Git çakışmalarını satırlara değil kodun yapısına bakarak çözen birleştirme aracı, dokuz dil tanır. 10 açık kaynak depoda git'in çakışmayla bıraktığı 1.503 dosyanın 737'sini çözdü, 630'u o gün insanın kaydettiğiyle aynı. [Dene](https://osmantugraseker35-lab.github.io/structural-merge/?lang=tr)
 
 **[kördüğüm](https://github.com/osmantugraseker35-lab/regex-doctor)** · TypeScript
 Tek bir metinle kilitlenen JavaScript regexlerini bulur, her metinde aynı eşleştiğini kanıtladığı hızlı karşılığını yazar. Popüler npm paketlerinin 23.704 regexinde bulduğu 76 üstel regexin hepsi Node'u gerçekten kilitledi. Komut satırı ve ESLint kuralı var. [Dene](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=tr)
-
-**[çizelge](https://github.com/osmantugraseker35-lab/school-timetable)** · Rust, TypeScript
-Okulun haftalık ders programını tarayıcıda hazırlar: ilkokul, ortaokul, lise. Dersleri elle taşırsın, çakışma olursa uyarır, istersen düzeltir. Her sınıfın ve öğretmenin programı PNG olarak iner. SAT çözücüsü sıfırdan yazıldı, yanıtları OR-Tools ile karşılaştırılıyor. [Dene](https://osmantugraseker35-lab.github.io/school-timetable/?lang=tr)
 
 **[gerisar](https://github.com/osmantugraseker35-lab/python-rewind)** · Python
 Programı satır satır kaydedip tarayıcıda ileri geri sardıran hata ayıklayıcı. Bir değişkene tıklayınca onu değiştiren bütün satırlar sıralanır, kalan pytest testlerinin kaydını da çıkarır. Kaydı, rastgele programlarda bağımsız bir izleyiciyle karşılaştırılıyor. [Dene](https://osmantugraseker35-lab.github.io/python-rewind/?lang=tr)
@@ -93,14 +103,8 @@ Postgres taşıma dosyasını gömülü bir Postgres'te çalıştırıp hangi ta
 **[arabul](https://github.com/osmantugraseker35-lab/static-search)** · TypeScript
 Statik siteler için sunucusuz arama. Türkçe ekleri söker, "kitaplarımızdan" yazınca "kitabı" geçen sayfayı da bulur. Aynı sorgularda Pagefind sayfaların %85'ini, arabul %97'sini buldu. Kendi Word, epub ve altyazı dosyalarında da arar. [Dene](https://osmantugraseker35-lab.github.io/static-search/?lang=tr)
 
-**[çoğunluk](https://github.com/osmantugraseker35-lab/raft-playground)** · TypeScript
-Raft ile uzlaşan dağıtık anahtar-değer deposu. Lider çökse de yanıtlanmış yazma kaybolmaz. Çöken sunucu, kopan ağ ve yarım kalan disk yazmasıyla binlerce rastgele senaryoda doğrusallanabilirliği denetleniyor. Tarayıcıda beş sunuculu bir küme bozulup zamanı geri sarılabiliyor. [Dene](https://osmantugraseker35-lab.github.io/raft-playground/?lang=tr)
-
 **[hece](https://github.com/osmantugraseker35-lab/turkish-lang)** · Rust
 Türkçe sözdizimli, statik türlü programlama dili. Derleyicisi WebAssembly üretir ve kendisi de tarayıcıda çalışır. Üretilen kod, rastgele programlarla bağımsız bir yorumlayıcıya karşı test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=tr)
-
-**[beraber](https://github.com/osmantugraseker35-lab/collab-editor)** · TypeScript
-Birkaç kişinin aynı metni aynı anda yazdığı düzenleyici. Bağlantı kopunca yazmaya devam edilir, geri gelince herkesin yazdığı birleşir. Kendi sunucunda hesap ve belge başına okuma, yazma yetkisi var, varsayılan boyut sınırı yok. Birleştirmeyi yapan CRDT sıfırdan yazıldı, rastgele senaryolarla test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/collab-editor/?lang=tr)
 
 **[defter](https://github.com/osmantugraseker35-lab/pure-python-sql)** · Python
 Sıfırdan yazılmış tek dosyalık SQL veritabanı: B+ ağacı, işlem günlüğü, sorgu planlayıcı. Rastgele sorgularla SQLite'a karşı, her yazma noktasında kesilen sahte bir diskle de elektrik kesintisine karşı test ediliyor. [Dene](https://osmantugraseker35-lab.github.io/pure-python-sql/?lang=tr)
