@@ -2,48 +2,60 @@
 
 I build developer tools in Rust and TypeScript.
 
-[All projects](https://osmantugraseker35-lab.github.io/?lang=en) · [Hece](#hece) · [School Timetable](#school-timetable) · [Regex Doctor](#regex-doctor)
+[Portfolio](https://osmantugraseker35-lab.github.io/?lang=en) · [Contact](mailto:osmantugraseker35@gmail.com) · [Türkçe](https://osmantugraseker35-lab.github.io/tr/)
 
-## Hece
+## Featured projects
 
-I built a statically typed language with Turkish keywords. Its Rust compiler targets WebAssembly GC. Open the playground, choose **N queens**, and run it to count all 92 ways to place eight queens on a chessboard.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en"><img width="100%" src="https://raw.githubusercontent.com/osmantugraseker35-lab/turkish-lang/a4162df8b178497559803ad010dcafa9946fd567/docs/paylasim.jpg" alt="Turkish Lang playground for Hece"></a>
+<br><strong>Hece</strong><br>
+Write code in Turkish and compile it to WebAssembly with Rust.
+</td>
+<td width="50%" valign="top">
+<a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en"><img width="100%" src="kart/school-timetable.jpg" alt="Weekly school timetable"></a>
+<br><strong>School Timetable</strong><br>
+Build a weekly schedule with fewer gaps for teachers.
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en">Demo</a> · <a href="https://github.com/osmantugraseker35-lab/turkish-lang">Code</a></td>
+<td align="center"><a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en">Demo</a> · <a href="https://github.com/osmantugraseker35-lab/school-timetable">Code</a> · <a href="https://github.com/osmantugraseker35-lab/school-timetable#time">Benchmark</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en"><img width="100%" src="kart/regex-doctor.jpg" alt="Regex performance comparison"></a>
+<br><strong>Regex Doctor</strong><br>
+Find slow regexes and check which rewrites preserve matches.
+</td>
+<td width="50%" valign="top">
+<a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en"><img width="100%" src="kart/pg-lock-check.jpg" alt="PostgreSQL migration lock report"></a>
+<br><strong>PG Lock Check</strong><br>
+See which tables a PostgreSQL migration locks and for how long.
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en">Demo</a> · <a href="https://github.com/osmantugraseker35-lab/regex-doctor">Code</a> · <a href="https://github.com/osmantugraseker35-lab/regex-doctor/blob/main/docs/design.md">Proof</a></td>
+<td align="center"><a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en">Demo</a> · <a href="https://github.com/osmantugraseker35-lab/pg-lock-check">Code</a></td>
+</tr>
+</table>
 
-**[Try Hece](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/turkish-lang) · [Suggest a keyword](https://github.com/osmantugraseker35-lab/turkish-lang/issues/new)
+## More projects
 
-[![Running the N queens and Mandelbrot examples in the Hece playground](kart/turkish-lang.gif)](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)
-
-## School Timetable
-
-My Rust SAT solver schedules lessons around teacher availability. In one simulation with 12 classes and 27 teachers, it found a timetable with **zero gaps between lessons for teachers in 3.2 seconds** on one CPU core.
-
-**[Try School Timetable](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/school-timetable) · [Benchmark and OR-Tools comparison](https://github.com/osmantugraseker35-lab/school-timetable#time)
-
-[![The sample school timetable improves until teachers have no gaps between lessons](kart/school-timetable.gif)](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)
-
-## Regex Doctor
-
-Find JavaScript regular expressions that can freeze an app. The tool shows where matching slows down and suggests a faster rewrite only when it can prove that matches and capture groups stay the same.
-
-**[Try Regex Doctor](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/regex-doctor) · [How the proof works](https://github.com/osmantugraseker35-lab/regex-doctor/blob/main/docs/design.md)
-
-[![Comparing two slow regular expressions with a safe example](kart/regex-doctor.gif)](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en)
-
-<details>
-<summary>More projects</summary>
-
-**[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · Run a flowchart step by step on Windows, Linux or Android. [Download a release](https://github.com/osmantugraseker35-lab/flowchartmaker/releases)
-
-<a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en"><img src="kart/pg-lock-check.jpg" width="49%" alt="PG Lock Check: shows what a Postgres migration locks"></a>
-<a href="https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en"><img src="kart/e-invoice-checker.jpg" width="49%" alt="E-Invoice Checker: Turkish e-invoice XML viewer"></a>
-
-**[PG Lock Check](https://github.com/osmantugraseker35-lab/pg-lock-check)** · Runs a migration in an embedded PostgreSQL database and shows which tables it locks and when it releases each lock.
-
-**[E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · Opens Turkish e-invoice XML files, checks totals and electronic signatures, and exports the results to Excel.
-
-**[Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind)** · Record a Python run, then step backwards through it in a single HTML file to see where a value changed. [Try it](https://osmantugraseker35-lab.github.io/python-rewind/?lang=en)
-
+- **Apps** · [Flowchart Maker](https://github.com/osmantugraseker35-lab/flowchartmaker) · [E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker) · [Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind)
 - **Developer tools** · [Structural Merge](https://github.com/osmantugraseker35-lab/structural-merge) · [API Diff](https://github.com/osmantugraseker35-lab/api-diff) · [Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)
 - **Data and distributed systems** · [Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground) · [Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor) · [Pure Python SQL](https://github.com/osmantugraseker35-lab/pure-python-sql) · [Webhook Delivery](https://github.com/osmantugraseker35-lab/webhook-delivery) · [Static Search](https://github.com/osmantugraseker35-lab/static-search)
 - **Fabrication and 3D printing** · [Cutstock](https://github.com/osmantugraseker35-lab/cut-stock) · [Print Check](https://github.com/osmantugraseker35-lab/print-check) · [25 scale models](https://github.com/osmantugraseker35-lab/scale-models)
+
+<details>
+<summary>Walkthroughs and resources</summary>
+
+- **Hece** · [Watch N queens](kart/turkish-lang.gif) · [Suggest a keyword](https://github.com/osmantugraseker35-lab/turkish-lang/issues/new)
+- **School Timetable** · [Watch the solver reduce gaps](kart/school-timetable.gif)
+- **Regex Doctor** · [Watch a comparison](kart/regex-doctor.gif)
+- **Flowchart Maker** · [Download a release](https://github.com/osmantugraseker35-lab/flowchartmaker/releases)
+- **Python Rewind** · [Try the debugger](https://osmantugraseker35-lab.github.io/python-rewind/?lang=en)
+- **E-Invoice Checker** · [Open the viewer](https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en)
 
 </details>
