@@ -1,22 +1,40 @@
-**[All programs and models on one page](https://osmantugraseker35-lab.github.io/?lang=en)** · [Türkçe](README.tr.md)
+# Osman Tuğra Şeker
+
+I build developer tools in Rust and TypeScript. I also write compilers and solvers that run in the browser.
+
+**[All projects](https://osmantugraseker35-lab.github.io/?lang=en)** · [Türkçe](README.tr.md)
+
+## What would code look like in Turkish?
+
+I built **Hece**, a statically typed language with Turkish keywords. Its Rust compiler targets WebAssembly. Here, `eşle` maps a function over a list and `yaz` prints the result.
+
+```
+sabit sayılar = [1, 2, 3, 4]
+yaz(sayılar.eşle(x -> x * x))
+```
+
+**[Try Hece in your browser](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)** · [Compiler source](https://github.com/osmantugraseker35-lab/turkish-lang)
+
+## Browser demos
 
 <a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en"><img src="kart/school-timetable.jpg" width="49%" alt="School Timetable: free school timetable maker"></a>
-<a href="https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en"><img src="kart/e-invoice-checker.jpg" width="49%" alt="E-Invoice Checker: Turkish e-invoice XML viewer"></a>
 <a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en"><img src="kart/regex-doctor.jpg" width="49%" alt="Regex Doctor: finds regexes that hang"></a>
+
+**[School Timetable](https://github.com/osmantugraseker35-lab/school-timetable)** · I wrote a SAT solver in Rust to schedule classes around teacher availability. On one test with 12 classes and 27 teachers, it found a timetable with no gaps between lessons in 3.2 seconds. [Test setup and OR-Tools comparison](https://github.com/osmantugraseker35-lab/school-timetable#time)
+
+**[Regex Doctor](https://github.com/osmantugraseker35-lab/regex-doctor)** · Finds JavaScript regexes that can freeze an app. It suggests a faster rewrite only when it can prove that matches and capture groups stay the same. [How the proof works](https://github.com/osmantugraseker35-lab/regex-doctor/blob/main/docs/design.md)
+
 <a href="https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en"><img src="kart/pg-lock-check.jpg" width="49%" alt="PG Lock Check: shows what a Postgres migration locks"></a>
+<a href="https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en"><img src="kart/e-invoice-checker.jpg" width="49%" alt="E-Invoice Checker: Turkish e-invoice XML viewer"></a>
 
-**[School Timetable](https://github.com/osmantugraseker35-lab/school-timetable)** · Rust, TypeScript
-Builds a school's weekly timetable in the browser. The SAT solver is written from scratch and compared against OR-Tools. [Try it](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)
+**[PG Lock Check](https://github.com/osmantugraseker35-lab/pg-lock-check)** · Runs a migration in an embedded PostgreSQL database and shows which tables it locks and when it releases each lock.
 
-**[E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · TypeScript
-Opens Turkish e-invoice XML in the browser, checks its totals and electronic signature, exports to Excel. [Try it](https://osmantugraseker35-lab.github.io/e-invoice-checker/?lang=en)
+**[E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker)** · Opens Turkish e-invoice XML files, checks totals and electronic signatures, and exports the results to Excel.
 
-**[Regex Doctor](https://github.com/osmantugraseker35-lab/regex-doctor)** · TypeScript
-Finds JavaScript regexes that a single string can hang and writes a fast one proven to match the same way. [Try it](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en) · [How the proof works](https://github.com/osmantugraseker35-lab/regex-doctor/blob/main/docs/design.md)
+## More projects
 
-**[PG Lock Check](https://github.com/osmantugraseker35-lab/pg-lock-check)** · TypeScript
-Runs a Postgres migration in an embedded Postgres and shows which table it locks and until when. Tested in CI against real servers, Postgres 14 to 19. [Try it](https://osmantugraseker35-lab.github.io/pg-lock-check/?lang=en)
+**[Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind)** · Record a Python run, then step backwards through it in a single HTML file to see where a value changed. [Try it](https://osmantugraseker35-lab.github.io/python-rewind/?lang=en)
 
-**More:** [Structural Merge](https://github.com/osmantugraseker35-lab/structural-merge) · [Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind) · [Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor) · [Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground) · [Pure Python SQL](https://github.com/osmantugraseker35-lab/pure-python-sql) · [Turkish Lang](https://github.com/osmantugraseker35-lab/turkish-lang) · [Static Search](https://github.com/osmantugraseker35-lab/static-search) · [Webhook Delivery](https://github.com/osmantugraseker35-lab/webhook-delivery) · [API Diff](https://github.com/osmantugraseker35-lab/api-diff) · [Cutstock](https://github.com/osmantugraseker35-lab/cut-stock) · [Print Check](https://github.com/osmantugraseker35-lab/print-check) · [flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker) · [Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)
-
-**3D printing:** [25 scale models](https://github.com/osmantugraseker35-lab/scale-models) of aircraft, vehicles and ships made in Turkey.
+- **Developer tools** · [Structural Merge](https://github.com/osmantugraseker35-lab/structural-merge) · [API Diff](https://github.com/osmantugraseker35-lab/api-diff) · [flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker) · [Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)
+- **Data and distributed systems** · [Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground) · [Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor) · [Pure Python SQL](https://github.com/osmantugraseker35-lab/pure-python-sql) · [Webhook Delivery](https://github.com/osmantugraseker35-lab/webhook-delivery) · [Static Search](https://github.com/osmantugraseker35-lab/static-search)
+- **Fabrication and 3D printing** · [Cutstock](https://github.com/osmantugraseker35-lab/cut-stock) · [Print Check](https://github.com/osmantugraseker35-lab/print-check) · [25 scale models](https://github.com/osmantugraseker35-lab/scale-models)
