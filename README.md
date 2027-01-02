@@ -1,32 +1,35 @@
-[![Osman Tuğra Şeker · CEO, Otunar Company · Rust, TypeScript, WebAssembly](kart/ots-premium.png)](https://osmantugraseker35-lab.github.io/?lang=en)
+# Osman Tuğra Şeker
 
-I build developer tools in Rust and TypeScript. In your browser, you can run code in Turkish, schedule a school week, or find a regex that can freeze an app.
+CEO at **Otunar Company** · I build developer tools in Rust and TypeScript.
 
-**[All projects](https://osmantugraseker35-lab.github.io/?lang=en)** · [Türkçe](README.tr.md)
+[All projects](https://osmantugraseker35-lab.github.io/?lang=en) · [Hece](#hece) · [School Timetable](#school-timetable) · [Regex Doctor](#regex-doctor)
 
-## What would code look like in Turkish?
+## Hece
 
-I built **Hece**, a statically typed language with Turkish keywords. Its Rust compiler targets WebAssembly. Here, `eşle` maps a function over a list and `yaz` prints the result.
+I built a statically typed language with Turkish keywords. Its Rust compiler targets WebAssembly GC. Open the playground, choose **N queens**, and run it to see all 92 solutions counted for an eight-by-eight board.
 
-```
-sabit sayılar = [1, 2, 3, 4]
-yaz(sayılar.eşle(x -> x * x))
-```
+**[Try Hece](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/turkish-lang) · [Suggest a keyword](https://github.com/osmantugraseker35-lab/turkish-lang/issues/new)
 
-**[Try Hece in your browser](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)** · [Compiler source](https://github.com/osmantugraseker35-lab/turkish-lang)
+[![Running the N queens and Mandelbrot examples in the Hece playground](kart/turkish-lang.gif)](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)
 
-Which Turkish keyword would you add to Hece? [Suggest a keyword with a code example](https://github.com/osmantugraseker35-lab/turkish-lang/issues/new)
+## School Timetable
 
-## School Timetable & Regex Doctor
+My Rust SAT solver schedules lessons around teacher availability. In one simulation with 12 classes and 27 teachers, it found a timetable with **zero gaps between lessons for teachers in 3.2 seconds** on one CPU core.
 
-<a href="https://osmantugraseker35-lab.github.io/school-timetable/?lang=en"><img src="kart/school-timetable.jpg" width="49%" alt="School Timetable: free school timetable maker"></a>
-<a href="https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en"><img src="kart/regex-doctor.jpg" width="49%" alt="Regex Doctor: finds regexes that hang"></a>
+**[Try School Timetable](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/school-timetable) · [Benchmark and OR-Tools comparison](https://github.com/osmantugraseker35-lab/school-timetable#time)
 
-**[School Timetable](https://github.com/osmantugraseker35-lab/school-timetable)** · I wrote a SAT solver in Rust to schedule classes around teacher availability. In a simulation with 12 classes and 27 teachers, it found a schedule with **zero gaps for teachers in 3.2 seconds** on one CPU core. [Test setup and OR-Tools comparison](https://github.com/osmantugraseker35-lab/school-timetable#time)
+[![The sample school timetable improves until teachers have no gaps between lessons](kart/school-timetable.gif)](https://osmantugraseker35-lab.github.io/school-timetable/?lang=en)
 
-**[Regex Doctor](https://github.com/osmantugraseker35-lab/regex-doctor)** · Finds JavaScript regexes that can freeze an app. It suggests a faster rewrite only when it can prove that matches and capture groups stay the same. [How the proof works](https://github.com/osmantugraseker35-lab/regex-doctor/blob/main/docs/design.md)
+## Regex Doctor
 
-## More projects
+Find JavaScript regular expressions that can freeze an app. The tool shows where matching slows down and suggests a faster rewrite only when it can prove that matches and capture groups stay the same.
+
+**[Try Regex Doctor](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/regex-doctor) · [How the proof works](https://github.com/osmantugraseker35-lab/regex-doctor/blob/main/docs/design.md)
+
+[![Comparing two slow regular expressions with a safe example](kart/regex-doctor.gif)](https://osmantugraseker35-lab.github.io/regex-doctor/?lang=en)
+
+<details>
+<summary>More projects</summary>
 
 **[flowchartmaker](https://github.com/osmantugraseker35-lab/flowchartmaker)** · Run a flowchart step by step on Windows, Linux or Android. [Download a release](https://github.com/osmantugraseker35-lab/flowchartmaker/releases)
 
@@ -42,3 +45,5 @@ Which Turkish keyword would you add to Hece? [Suggest a keyword with a code exam
 - **Developer tools** · [Structural Merge](https://github.com/osmantugraseker35-lab/structural-merge) · [API Diff](https://github.com/osmantugraseker35-lab/api-diff) · [Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)
 - **Data and distributed systems** · [Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground) · [Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor) · [Pure Python SQL](https://github.com/osmantugraseker35-lab/pure-python-sql) · [Webhook Delivery](https://github.com/osmantugraseker35-lab/webhook-delivery) · [Static Search](https://github.com/osmantugraseker35-lab/static-search)
 - **Fabrication and 3D printing** · [Cutstock](https://github.com/osmantugraseker35-lab/cut-stock) · [Print Check](https://github.com/osmantugraseker35-lab/print-check) · [25 scale models](https://github.com/osmantugraseker35-lab/scale-models)
+
+</details>
