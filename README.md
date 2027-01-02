@@ -1,8 +1,10 @@
 # Osman Tuğra Şeker
 
-I build open-source tools in **Rust and TypeScript** to catch slow JavaScript patterns and database locks before deployment.
+I build developer tools and educational software in **Rust and TypeScript**. You can run [Hece](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en) in your browser, step through a diagram in [Flowchart Maker](https://github.com/osmantugraseker35-lab/flowchartmaker), or replay a Python program with [Python Rewind](https://osmantugraseker35-lab.github.io/python-rewind/?lang=en).
 
-[All demos](https://osmantugraseker35-lab.github.io/) · [Türkçe](https://osmantugraseker35-lab.github.io/tr/) · [Engineering notes](#engineering-notes) · [Contribute](#contribute) · [Contact](mailto:osmantugraseker35@gmail.com?subject=Project%20inquiry)
+**Türkçe** · [Hece ile Türkçe kod yaz](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=tr) · [Akış şemasını adım adım çalıştır](https://github.com/osmantugraseker35-lab/flowchartmaker/blob/main/README.tr.md) · [Ders programı oluştur](https://osmantugraseker35-lab.github.io/school-timetable/?lang=tr)
+
+[All projects](https://osmantugraseker35-lab.github.io/) · [Tüm projeler](https://osmantugraseker35-lab.github.io/tr/) · [Engineering notes](#engineering-notes) · [Contribute](#contribute) · [Contact](mailto:osmantugraseker35@gmail.com?subject=Project%20inquiry)
 
 ## Code review tools
 
