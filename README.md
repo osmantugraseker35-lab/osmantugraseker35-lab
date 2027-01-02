@@ -99,7 +99,7 @@ For a code change, open a pull request in the relevant repository. Link the issu
 <details>
 <summary>More projects</summary>
 
-- **Apps** · [Flowchart Maker](https://github.com/osmantugraseker35-lab/flowchartmaker) · [E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker) · [Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind)
+- **Apps** · [Flowchart Maker](https://github.com/osmantugraseker35-lab/flowchartmaker) · [E-Invoice Checker](https://github.com/osmantugraseker35-lab/e-invoice-checker) · [Python Rewind](https://github.com/osmantugraseker35-lab/python-rewind) · [Kivrelis](https://github.com/osmantugraseker35-lab/kivrelis) (Firefox-based browser, source only)
 - **Developer tools** · [Structural Merge](https://github.com/osmantugraseker35-lab/structural-merge) · [API Diff](https://github.com/osmantugraseker35-lab/api-diff) · [Project Launcher](https://github.com/osmantugraseker35-lab/project-launcher)
 - **Data and distributed systems** · [Raft Playground](https://github.com/osmantugraseker35-lab/raft-playground) · [Collab Editor](https://github.com/osmantugraseker35-lab/collab-editor) · [Pure Python SQL](https://github.com/osmantugraseker35-lab/pure-python-sql) · [Webhook Delivery](https://github.com/osmantugraseker35-lab/webhook-delivery) · [Static Search](https://github.com/osmantugraseker35-lab/static-search)
 - **Fabrication and 3D printing** · [Cutstock](https://github.com/osmantugraseker35-lab/cut-stock) · [Print Check](https://github.com/osmantugraseker35-lab/print-check) · [25 scale models](https://github.com/osmantugraseker35-lab/scale-models)
