@@ -52,6 +52,22 @@ Build a weekly schedule with fewer gaps for teachers.
 
 **For schools** · [Discuss a pilot](mailto:osmantugraseker35@gmail.com?subject=School%20timetable%20pilot) with a class count and one scheduling rule. Please omit personal data.
 
+## Desktop browser
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/osmantugraseker35-lab/kivrelis"><img width="100%" src="kart/kivrelis.jpg" alt="Kivrelis customization panel open beside a web page"></a>
+</td>
+<td width="50%" valign="top">
+<strong>Kivrelis</strong><br>
+Restyle a Firefox-based browser from a toolbar panel: colours, tab style, corners and layout. Development snapshot, source only.
+<br><br>
+<a href="https://github.com/osmantugraseker35-lab/kivrelis">Code</a> · <a href="https://github.com/osmantugraseker35-lab/kivrelis/releases">Releases</a>
+</td>
+</tr>
+</table>
+
 ## Engineering notes
 
 | Project | What the tests show |
