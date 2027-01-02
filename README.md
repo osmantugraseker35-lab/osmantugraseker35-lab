@@ -1,4 +1,4 @@
-[![Osman Tuğra Şeker · CEO, Otunar Company · Hece](kart/hece.gif)](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)
+[![Osman Tuğra Şeker · CEO, Otunar Company · Rust, TypeScript, WebAssembly](kart/ots-premium.png)](https://osmantugraseker35-lab.github.io/?lang=en)
 
 I build developer tools in Rust and TypeScript. In your browser, you can run code in Turkish, schedule a school week, or find a regex that can freeze an app.
 

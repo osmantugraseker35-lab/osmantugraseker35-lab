@@ -1,4 +1,4 @@
-[![Osman Tuğra Şeker · CEO, Otunar Company · Hece](kart/hece.gif)](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=tr)
+[![Osman Tuğra Şeker · CEO, Otunar Company · Rust, TypeScript, WebAssembly](kart/ots-premium.png)](https://osmantugraseker35-lab.github.io/?lang=tr)
 
 Rust ve TypeScript ile geliştirici araçları yazıyorum. Aşağıda Türkçe kod çalıştırabilir, bir okulun ders programını oluşturabilir ve uygulamanı kilitleyebilecek düzenli ifadeleri bulabilirsin.
 
