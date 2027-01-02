@@ -1,12 +1,12 @@
 # Osman Tuğra Şeker
 
-CEO at **Otunar Company** · I build developer tools in Rust and TypeScript.
+I build developer tools in Rust and TypeScript.
 
 [All projects](https://osmantugraseker35-lab.github.io/?lang=en) · [Hece](#hece) · [School Timetable](#school-timetable) · [Regex Doctor](#regex-doctor)
 
 ## Hece
 
-I built a statically typed language with Turkish keywords. Its Rust compiler targets WebAssembly GC. Open the playground, choose **N queens**, and run it to see all 92 solutions counted for an eight-by-eight board.
+I built a statically typed language with Turkish keywords. Its Rust compiler targets WebAssembly GC. Open the playground, choose **N queens**, and run it to count all 92 ways to place eight queens on a chessboard.
 
 **[Try Hece](https://osmantugraseker35-lab.github.io/turkish-lang/?lang=en)** · [Source](https://github.com/osmantugraseker35-lab/turkish-lang) · [Suggest a keyword](https://github.com/osmantugraseker35-lab/turkish-lang/issues/new)
 
